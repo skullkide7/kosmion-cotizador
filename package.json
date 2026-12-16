@@ -1,0 +1,14 @@
+{
+  "name": "kosmion-cotizador",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cotizador automático: genera cotizaciones en PDF y las envía por correo.",
+  "scripts": { "test:quote": "node scripts/test-quote.js" },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "dotenv": "^16.4.5",
+    "pdfkit": "^0.15.0",
+    "qrcode": "^1.5.4",
+    "resend": "^4.0.1"
+  }
+}

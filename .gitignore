@@ -1,0 +1,8 @@
+node_modules/
+.env*
+!.env.example
+.vercel/
+output/
+data/counter.json
+assets/logo.png
+.DS_Store

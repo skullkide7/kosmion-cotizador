@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "slug": "electricidad", "label": "Electricidad" },
+    { "slug": "sensores", "label": "Sensores" }
+  ],
+  "products": [
+    { "category": "electricidad", "slug": "producto-a", "code": "EJ-00001", "title": "Tablero de ejemplo", "price": 100000, "delivery_time": "30 días hábiles" },
+    { "category": "sensores", "slug": "producto-b", "code": "EJ-00002", "title": "Sensor de ejemplo", "price": 50000, "delivery_time": "15 días hábiles" }
+  ]
+}
